@@ -8,7 +8,7 @@ import type { ICommentProps } from "../../types/interfaces"
 
 export default function Comment (props: ICommentProps) {
     
-    const { name, facePic, commentary, id: commentID, handleDelete } = props
+    const { name, facePic, commentary, id, handleDelete } = props
     const [isLiked, setIsLiked] = useState<boolean>(false)
     const [likeCount, setLikeCount] = useState<number>(0)
 
@@ -41,7 +41,7 @@ export default function Comment (props: ICommentProps) {
                         </div>
 
                         <button className={styles.trashButton}
-                            onClick={() => handleDelete?.(commentID)}>
+                            onClick={() => handleDelete(id)}>
                             <img
                                 src={TrashIcon}
                                 alt="Ícone de lixeira"
@@ -56,7 +56,7 @@ export default function Comment (props: ICommentProps) {
                 </div>
 
                 <button
-                    onClick={() => handleLike()}
+                    onClick={handleLike}
                     className={`${styles.likeButton} ${isLiked ? styles.blueLikeButton : ""}`}>
                         <img
                             src={isLiked ? LikeTrue : LikeFalse}
