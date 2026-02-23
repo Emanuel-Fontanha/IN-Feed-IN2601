@@ -1,0 +1,130 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    background-color: #0e0e1b;
+    width: 55vw;
+    min-height: 70vh;
+    border-radius: 20px;
+    padding: 35px 35px 40px;
+    font-family: 'Inter';
+}
+.mainPostCardSection {
+    min-height: inherit;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 40px;
+}
+.personInfo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.infoDiv {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.personPicture {
+    border-radius: 50%;
+    border: 5px solid #004B96;
+    width: 80px;
+    transition: transform 0.2s ease-in-out;
+
+    &:hover {
+        transform: scale(1.2);
+    }
+}
+.nameProfessionDiv {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.name {
+    color: #FFF;
+    font-size: 24px;
+    font-weight: 400;
+}
+.profession {
+    color: #999;
+    font-size: 16px;
+    font-weight: 400;
+}
+.publishedSince {
+    color: #FFF;
+    font-size: 16px;
+    font-weight: 400;
+}
+.textComment {
+    color: #CCC;
+    font-size: 16px;
+    font-weight: 400;
+    opacity: 0.8;
+}
+.feedbackSection {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.feedbackTitle {
+    color: #FFF;
+    font-size: 16px;
+    font-weight: 700;
+    font-style: bold;
+}
+.textareaComment {
+    resize: none;
+    font-family: 'Inter';
+    color: #444444;
+    font-size: 16px;
+    font-weight: 500;
+    outline: none;
+    background-color: #DDD;
+    padding: 15px;
+    border: 3px solid #036FDB;
+    border-radius: 8px;
+    height: 112px;
+    transition: background-color 0.2s ease-in-out;
+
+    &:hover, &:focus {
+        background-color: #c9c9c9;
+    }
+
+    &::placeholder {
+        font-size: 16px;
+        font-weight: 500;
+    }
+
+    &:focus::placeholder {
+        opacity: 0;
+    }
+
+    &::-webkit-scrollbar {
+        display: none;
+    }
+}
+.buttonComment {
+    outline: none;
+    background-color: #036FDB;
+    color: #FFF;
+    font-size: 16px;
+    font-weight: 700;
+    font-style: bold;
+    width: 140px;
+    height: 50px;
+    border: none;
+    border-radius: 8px;
+    transition: transform 0.2s ease-in-out;
+
+    &:hover, &:focus {
+        cursor: pointer;
+        transform: translateY(-10%)
+    }
+}
+.commentSection {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 20px 0px 0px;
+}
