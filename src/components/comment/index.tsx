@@ -3,23 +3,23 @@ import styles from "./styles.module.css"
 import TrashIcon from "../../assets/trash.png"
 import LikeFalse from "../../assets/likeFalse.png"
 import LikeTrue from "../../assets/likeTrue.png"
-import type { IComment } from "../../types/interfaces"
+import type { ICommentProps } from "../../types/interfaces"
 
 
-export default function Comment (props: IComment) {
+export default function Comment (props: ICommentProps) {
     
-    const { name, facePic, commentary, commentID, handleDelete } = props
+    const { name, facePic, commentary, id: commentID, handleDelete } = props
     const [isLiked, setIsLiked] = useState<boolean>(false)
     const [likeCount, setLikeCount] = useState<number>(0)
 
 
     function handleLike () {
         if (isLiked) {
-            setLikeCount(likeCount - 1)
+            setLikeCount(prev => prev - 1)
         } else {
-            setLikeCount(likeCount + 1)
+            setLikeCount(prev => prev + 1)
         }
-        setIsLiked(!isLiked)
+        setIsLiked(prev => !prev)
     }
 
 

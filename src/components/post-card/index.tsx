@@ -31,17 +31,17 @@ export default function PostCard (props: IPostCard) {
                 name: "Convidado",
                 facePic: User,
                 commentary: comment,
-                commentID: createId()
+                id: createId()
             }
-            setAllComments(() => [commentObject, ...allComments])
+            setAllComments(prev => [commentObject, ...prev])
             setComment("")
         }
     }
 
 
     function deleteComment (commentID: number) {
-        const remainingComments: IComment[] = allComments.filter(comment => comment.commentID !== commentID)
-        setAllComments(remainingComments)
+        setAllComments(prev =>
+            prev.filter(comment => comment.id !== commentID))
     }
 
 
@@ -51,17 +51,17 @@ export default function PostCard (props: IPostCard) {
                 {
                     name: "Felyppe Nunes",
                     facePic: Felyppe,
-                    commentID: createId()
+                    id: createId()
                 },
                 {
                     name: "Mellany Carter",
                     facePic: Mellany,
-                    commentID: createId()
+                    id: createId()
                 },
                 {
                     name: "Jessy Logan",
                     facePic: Jessy,
-                    commentID: createId()
+                    id: createId()
                 }
             ])
         }
@@ -110,13 +110,13 @@ export default function PostCard (props: IPostCard) {
             {/* Espaço em que os comentários entram */}
             <section className={styles.commentSection}>
                 {
-                    allComments.map((user) => (
+                    allComments.map((comment) => (
                         <Comment
-                            key={user.commentID}
-                            name={user.name}
-                            facePic={user.facePic}
-                            commentary={user.commentary}
-                            commentID={user.commentID}
+                            key={comment.id}
+                            name={comment.name}
+                            facePic={comment.facePic}
+                            commentary={comment.commentary}
+                            id={comment.id}
                             handleDelete={deleteComment}/>
                     ))
                 }
