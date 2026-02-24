@@ -73,7 +73,7 @@
     font-weight: 700;
     font-style: bold;
 }
-.textareaComment {
+#textareaComment {
     resize: none;
     font-family: 'Inter';
     color: #444444;
@@ -104,7 +104,7 @@
         display: none;
     }
 }
-.buttonComment {
+#buttonComment {
     outline: none;
     background-color: #036FDB;
     color: #FFF;

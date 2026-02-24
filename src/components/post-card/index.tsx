@@ -96,11 +96,11 @@ export default function PostCard (props: IPostCard) {
                     <h4 className={styles.feedbackTitle}>Deixe seu feedback</h4>
                     <textarea
                         placeholder="Escreva um comentário..."
-                        className={styles.textareaComment}
+                        id={styles.textareaComment}
                         value={comment}
                         onChange={(e) => setComment(e.target.value)}/>
                     <button
-                        className={styles.buttonComment}
+                        id={styles.buttonComment}
                         onClick={createCommentCard}>
                         Comentar</button>
                 </section>
