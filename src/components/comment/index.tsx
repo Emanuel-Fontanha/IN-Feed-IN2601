@@ -40,12 +40,11 @@ export default function Comment (props: ICommentProps) {
                             <p className={styles.hour}>{commentary ? "Agora" : "Cerca de 2h"}</p>
                         </div>
 
-                        <button className={styles.trashButton}
+                        <button id={styles.trashButton}
                             onClick={() => handleDelete(id)}>
                             <img
                                 src={TrashIcon}
-                                alt="Ícone de lixeira"
-                                className={styles.trashIcon}/>
+                                alt="Ícone de lixeira"/>
                         </button>
                     </div>
 
@@ -57,7 +56,8 @@ export default function Comment (props: ICommentProps) {
 
                 <button
                     onClick={handleLike}
-                    className={`${styles.likeButton} ${isLiked ? styles.blueLikeButton : ""}`}>
+                    id={styles.likeButton}
+                    className={`${isLiked ? styles.blueLikeButton : ""}`}>
                         <img
                             src={isLiked ? LikeTrue : LikeFalse}
                             alt="Ícone de like"/>

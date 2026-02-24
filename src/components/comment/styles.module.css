@@ -52,7 +52,7 @@
     font-weight: 700;
     font-style: bold;
 }
-.trashButton {
+#trashButton {
     background-color: #1C1C2F;
     outline: none;
     border: 3px solid #1C1C2F;
@@ -70,7 +70,7 @@
     font-size: 14px;
     font-weight: 400;
 }
-.likeButton {
+#likeButton {
     display: flex;
     align-items: center;
     gap: 10px;
@@ -90,10 +90,10 @@
         cursor: pointer;
     }
 
-    &:focus {
+    &:focus-visible {
         border: 2px solid #036FDB;
     }
 }
-.blueLikeButton {
+#likeButton.blueLikeButton {
     color: #036FDB;
 }
